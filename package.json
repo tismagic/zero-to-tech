@@ -16,15 +16,18 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/tismagic/zero-to-tech/issues"
   },
   "homepage": "https://github.com/tismagic/zero-to-tech#readme",
   "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
     "vite": "^8.4.4"
   },
   "dependencies": {
-    "animejs": "^5.1.0"
+    "animejs": "^5.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }
